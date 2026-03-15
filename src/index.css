@@ -1,0 +1,115 @@
+/* --------- Generell side --------- */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f2f2;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* --------- Overskrifter --------- */
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin: 0;
+}
+
+/* --------- Søkefelt --------- */
+
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* --------- Filmliste --------- */
+
+ul {
+  list-style: none;
+  padding: 0;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* --------- Filmkort --------- */
+
+article {
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+  transition: transform 0.2s ease;
+}
+
+article:hover {
+  transform: scale(1.03);
+}
+
+/* --------- Poster --------- */
+
+figure {
+  margin: 0;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+/* --------- Filmtekst --------- */
+
+header {
+  padding: 10px;
+}
+
+header p {
+  color: #666;
+  margin: 5px 0 0 0;
+}
+
+/* --------- MoviePage --------- */
+
+section article {
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+section article p {
+  padding: 10px 20px;
+}
+
+/* --------- Navigasjon --------- */
+
+nav {
+  margin-bottom: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #0077cc;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* --------- Lenker --------- */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
