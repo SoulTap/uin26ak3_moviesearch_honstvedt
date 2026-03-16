@@ -29,7 +29,7 @@ function MoviePage(){
                 </header>
 
                 <figure>
-                    {film.Poster !== "N/A" ?(<img src={film.Poster} alt={film.Title}/>):(<p>No image</p>)}
+                    {film.Poster && film.Poster !== "N/A" ?(<img src={film.Poster} alt={film.Title}/>):(<p>No image</p>)}
                 </figure>
                 <p>{film.Plot}</p>
             </article>

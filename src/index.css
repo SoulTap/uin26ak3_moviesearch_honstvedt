@@ -1,4 +1,4 @@
-/* --------- Generell side --------- */
+/*Generell side*/
 
 body {
   margin: 0;
@@ -12,7 +12,7 @@ main {
   padding: 20px;
 }
 
-/* --------- Overskrifter --------- */
+/*Overskrifter*/
 
 h1 {
   text-align: center;
@@ -23,7 +23,7 @@ h2 {
   margin: 0;
 }
 
-/* --------- Søkefelt --------- */
+/*Søkefelt*/
 
 input {
   width: 100%;
@@ -32,7 +32,7 @@ input {
   margin-bottom: 20px;
 }
 
-/* --------- Filmliste --------- */
+/*Filmliste*/
 
 ul {
   list-style: none;
@@ -43,7 +43,7 @@ ul {
   gap: 20px;
 }
 
-/* --------- Filmkort --------- */
+/*Filmkort*/
 
 article {
   background: white;
@@ -58,7 +58,7 @@ article:hover {
   transform: scale(1.03);
 }
 
-/* --------- Poster --------- */
+/*Poster*/
 
 figure {
   margin: 0;
@@ -69,7 +69,7 @@ img {
   display: block;
 }
 
-/* --------- Filmtekst --------- */
+/*Filmtekst*/
 
 header {
   padding: 10px;
@@ -80,7 +80,7 @@ header p {
   margin: 5px 0 0 0;
 }
 
-/* --------- MoviePage --------- */
+/*MoviePage*/
 
 section article {
   max-width: 600px;
@@ -88,11 +88,14 @@ section article {
   text-align: center;
 }
 
-section article p {
-  padding: 10px 20px;
+/* Mindre posterbilde på filmsiden */
+
+section article img {
+  max-width: 250px;
+  margin: 20px auto;
 }
 
-/* --------- Navigasjon --------- */
+/*Navigasjon*/
 
 nav {
   margin-bottom: 20px;
@@ -107,7 +110,7 @@ nav a:hover {
   text-decoration: underline;
 }
 
-/* --------- Lenker --------- */
+/*Lenker*/
 
 a {
   text-decoration: none;

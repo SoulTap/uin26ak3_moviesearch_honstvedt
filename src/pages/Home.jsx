@@ -4,6 +4,7 @@ import MovieCard from "../components/MovieCard"
 const API_KEY = "a1136a18"
 
 function Home(){
+    //setter usestate for både filmer å vise samt brukerens søk
     const [movies, setMovies] = useState([])
     const [search, setSearch] = useState("")
     
@@ -12,7 +13,7 @@ function Home(){
 
     async function fetchBondMovies() {
         //sender forespørsel til API
-        const response = await fetch(`https://www.omdbapi.com/?apikey=${API_KEY}&s=James Bond`)
+        const response = await fetch(`https://www.omdbapi.com/?apikey=${API_KEY}&s=james bond&type=movie`)
         
         //konverterer svaret fra API til javascript
         const data = await response.json()
@@ -30,7 +31,7 @@ function Home(){
             return
         }
 
-        const response = await fetch(`https://www.omdbapi.com/?apikey=${API_KEY}&s=${value}`)
+        const response = await fetch(`https://www.omdbapi.com/?apikey=${API_KEY}&s=${value}&type=movie`)
         const data = await response.json()
         if(data.Search){
             setMovies(data.Search)
