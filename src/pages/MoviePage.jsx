@@ -19,7 +19,7 @@ function MoviePage(){
     if(!film){
         return <p>Loading...</p>
     }
-
+    /*har problemer med å vise enkelte plakater/poster. får en feilmelding fra API som kan skyldes server problemer eller nettleserens sikkerhets protokoll */
     return(
         <section>
             <article>
